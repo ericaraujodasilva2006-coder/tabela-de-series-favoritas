@@ -1,0 +1,27 @@
+table {
+    width: 50%;
+    border-collapse: collapse;
+    background-color: rgb(69, 92, 153);
+    color:black;
+    font-family:'Courier New', Courier, monospace;
+    font-size: small;
+    
+    
+
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center  ;
+
+}
+
+body {
+    background-color:aqua;
+    color: rgb(69, 92, 153);
+    font-family:'Times New Roman', Times, serif;
+    font-size: medium;
+    
+
+}
